@@ -7,6 +7,6 @@ export const education: readonly Education[] = [
 ]
 
 export const languages: readonly Language[] = [
-  { name: 'Malagasy', greeting: '« Manao ahoana »', level: 'Langue maternelle', label: 'Natif', percent: 100 },
-  { name: 'Français', greeting: '« Bonjour »', level: 'Lu, écrit et parlé', label: 'Courant', percent: 80 },
+  { name: 'Malagasy', code: 'mg', greeting: '« Manao ahoana »', level: 'Langue maternelle', label: 'Natif', percent: 100 },
+  { name: 'Français', code: 'fr', greeting: '« Bonjour »', level: 'Lu, écrit et parlé', label: 'Courant', percent: 80 },
 ]
