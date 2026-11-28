@@ -1,10 +1,11 @@
 import { Header } from '@/components/layout/Header'
-import { Experience } from '@/components/sections/experience/Experience'
-import { Hero } from '@/components/sections/hero/Hero'
-import { Skills } from '@/components/sections/skills/Skills'
+import { Contact } from '@/components/sections/contact/Contact'
 import { Contracts } from '@/components/sections/contracts/Contracts'
 import { Education } from '@/components/sections/education/Education'
+import { Experience } from '@/components/sections/experience/Experience'
+import { Hero } from '@/components/sections/hero/Hero'
 import { Marquee } from '@/components/sections/Marquee'
+import { Skills } from '@/components/sections/skills/Skills'
 
 export function App() {
   return (
@@ -17,6 +18,7 @@ export function App() {
         <Skills />
         <Education />
         <Contracts />
+        <Contact />
       </main>
     </div>
   )
