@@ -8,3 +8,15 @@ export function scrollToSection(id: string): void {
   window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' })
   history.replaceState(null, '', `#${id}`)
 }
+
+/** Props for an in-page anchor that scrolls smoothly and still works without JS. */
+export function sectionLinkProps(id: string, onNavigate?: () => void) {
+  return {
+    href: `#${id}`,
+    onClick: (event: { preventDefault: () => void }) => {
+      event.preventDefault()
+      onNavigate?.()
+      scrollToSection(id)
+    },
+  }
+}
