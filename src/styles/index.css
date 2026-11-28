@@ -1,1 +1,129 @@
 @import 'tailwindcss';
+@import './fonts.css';
+
+/* ------------------------------------------------------------------ */
+/* Design tokens                                                       */
+/* ------------------------------------------------------------------ */
+@theme {
+  --breakpoint-nav: 51.25rem; /* 820px: desktop navigation */
+
+  --font-sans: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  --color-ink: #1d1b18;
+  --color-paper: #fbf6f4;
+  --color-paper-alt: #f6eeeb;
+  --color-cream: #f3efe7;
+  --color-receipt: #fffdf8;
+  --color-body: #3a3630;
+  --color-muted: #5a544b;
+  --color-faint: #6b655b;
+  --color-line: #cfc7b8;
+  --color-line-dark: #4a453e;
+  --color-muted-dark: #a59d90;
+  --color-tape: rgb(220 205 170 / 0.75);
+
+  --color-accent: oklch(0.56 0.17 8);
+  --color-accent-strong: oklch(0.5 0.17 8);
+  --color-accent-soft: oklch(0.74 0.13 8);
+  --color-accent-pale: oklch(0.86 0.09 8);
+  --color-accent-track: oklch(0.92 0.03 8);
+  --color-peach: oklch(0.9 0.07 45);
+  --color-success: oklch(0.62 0.17 145);
+
+  --ease-smooth: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-swift: cubic-bezier(0.7, 0, 0.2, 1);
+
+  --shadow-card: 0 24px 60px -30px oklch(0.56 0.17 8 / 0.45);
+  --shadow-lift: 0 28px 50px -28px oklch(0.56 0.17 8 / 0.55);
+  --shadow-polaroid: 0 18px 40px -18px rgb(40 30 20 / 0.35);
+
+  --animate-float: float 3s ease-in-out infinite alternate;
+  --animate-float-slow: float 4s ease-in-out infinite alternate;
+  --animate-pulse-dot: pulse-dot 1.6s infinite;
+  --animate-marquee: marquee 32s linear infinite;
+  --animate-slide-in: slide-in 500ms var(--ease-smooth) backwards;
+  --animate-rise-in: rise-in 450ms var(--ease-smooth) backwards;
+  --animate-menu-open: menu-open 550ms var(--ease-swift);
+  --animate-grow-x: grow-x 1200ms 300ms var(--ease-smooth) backwards;
+
+  @keyframes float {
+    to { translate: 0 -12px; }
+  }
+  @keyframes pulse-dot {
+    from { box-shadow: 0 0 0 0 oklch(0.62 0.17 145 / 0.6); }
+    to { box-shadow: 0 0 0 8px oklch(0.62 0.17 145 / 0); }
+  }
+  @keyframes marquee {
+    to { transform: translateX(-50%); }
+  }
+  @keyframes slide-in {
+    from { opacity: 0; transform: translateX(28px); }
+  }
+  @keyframes rise-in {
+    from { opacity: 0; transform: translateY(24px); }
+  }
+  @keyframes menu-open {
+    from { clip-path: circle(0% at calc(100% - 46px) 32px); }
+    to { clip-path: circle(150% at calc(100% - 46px) 32px); }
+  }
+  @keyframes grow-x {
+    from { transform: scaleX(0); }
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Base                                                                */
+/* ------------------------------------------------------------------ */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 4rem;
+  }
+  body {
+    @apply bg-paper text-ink font-sans antialiased;
+  }
+  a {
+    @apply text-inherit no-underline;
+  }
+  ::selection {
+    @apply bg-accent text-white;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-accent;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Scroll reveal (driven by useInView)                                 */
+/* ------------------------------------------------------------------ */
+@layer components {
+  .reveal {
+    transition:
+      opacity 900ms var(--ease-smooth),
+      transform 900ms var(--ease-smooth);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+  .reveal:not([data-visible='true']) {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .reveal:not([data-visible='true']) {
+    opacity: 1;
+    transform: none;
+  }
+}
