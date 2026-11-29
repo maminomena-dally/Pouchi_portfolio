@@ -18,7 +18,7 @@ export const profile = {
   availability: 'Disponible immédiatement',
   contractTypes: 'CDI · CDD · Freelance',
   cv: {
-    href: `${import.meta.env.BASE_URL}cv/CV_Sitraka_Raharimalala.docx`,
-    fileName: 'CV_Sitraka_Raharimalala.docx',
+    href: `${import.meta.env.BASE_URL}cv/CV_Sitraka_Raharimalala.pdf`,
+    fileName: 'CV_Sitraka_Raharimalala.pdf',
   },
 } as const satisfies Profile

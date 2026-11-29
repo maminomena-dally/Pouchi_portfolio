@@ -55,6 +55,6 @@ Principes :
 Le site est hébergé sur **Netlify**, relié au dépôt GitHub : chaque `git push` sur `main` déclenche un nouveau build et la mise en ligne automatique.
 La configuration est dans [`netlify.toml`](netlify.toml) (commande de build, dossier `dist`, version de Node) et les en-têtes HTTP dans [`public/_headers`](public/_headers).
 
-Mise en place (une seule fois) : *Netlify → Add new site → Import an existing project → GitHub → Pouchi_portfolio*. Les réglages sont lus depuis `netlify.toml`.
+Mise en place (une seule fois) : *Netlify → Add new site → Import an existing project → GitHub → Pouchi_portfolio*. Les réglages sont lus depuis `netlify.toml`. Nom du site : `sitrakiniaina` (URL https://sitrakiniaina.netlify.app/, citée dans le CV).
 
 Chaque pull request reçoit aussi une URL de prévisualisation (*Deploy Preview*).
