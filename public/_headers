@@ -1,4 +1,4 @@
-# Security & caching headers (Netlify / Cloudflare Pages format)
+# Security & caching headers (Netlify format)
 /*
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
