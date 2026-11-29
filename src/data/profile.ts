@@ -6,16 +6,15 @@ export const profile = {
   fullName: 'Raharimalala Sitrakiniaina Angeline',
   nickname: 'Sitraka',
   age: 28,
+  title: 'Vendeuse – Caissière',
   tagline:
-    'Vendeuse, caissière et technicienne informatique. Quatre ans derrière le comptoir des magasins tech de Fianarantsoa — à vendre, conseiller et réparer.',
-  email: 'raharimalalasitraka1234@gmail.com',
-  phones: [
-    { display: '034 86 972 60', international: '+261348697260' },
-    { display: '033 34 756 07', international: '+261333475607' },
-  ],
-  address: 'Ambodirano, 301 Fianarantsoa — Madagascar',
+    "Vendeuse et caissière. Quatre ans à tenir des commerces entre Fianarantsoa et Ambalavao — vendre, conseiller, encaisser et gérer les stocks.",
+  email: 'raharimalala.sitraka.angeline@gmail.com',
+  phones: [{ display: '034 74 577 80', international: '+261347457780' }],
+  address: 'Fianarantsoa — Madagascar',
   city: 'Fianarantsoa, Madagascar',
-  mobility: 'Mobile, apte aux déplacements fréquents',
+  mobility: 'Disponible pour des déplacements fréquents',
+  interests: ['Chant', 'Jeux vidéo'],
   availability: 'Disponible immédiatement',
   contractTypes: 'CDI · CDD · Freelance',
   cv: {

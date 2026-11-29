@@ -14,12 +14,14 @@ export interface Profile {
   fullName: string
   nickname: string
   age: number
+  title: string
   tagline: string
   email: string
   phones: readonly Phone[]
   address: string
   city: string
   mobility: string
+  interests: readonly string[]
   availability: string
   contractTypes: string
   cv: { href: string; fileName: string }
@@ -56,6 +58,8 @@ export interface Education {
   years: string
   title: string
   school: string
+  /** Optional precision shown under the school. */
+  detail?: string
 }
 
 export interface Language {

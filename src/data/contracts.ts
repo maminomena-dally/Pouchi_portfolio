@@ -14,7 +14,7 @@ export const contracts: readonly Contract[] = [
       'Vendeuse / conseillère de vente',
       'Caissière',
       'Responsable ou gérante de boutique',
-      'Technicienne informatique en magasin',
+      "Vendeuse en magasin d'informatique ou de téléphonie",
     ],
   },
   {
@@ -45,7 +45,7 @@ export const contracts: readonly Contract[] = [
     items: [
       'Animation commerciale et promotion en magasin',
       'Inventaire et mise en place du stock',
-      'Installation et dépannage informatique',
+      'Assistance technique de base (PC, téléphones)',
       'Prise en main d’un logiciel de caisse',
     ],
   },

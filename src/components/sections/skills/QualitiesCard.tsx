@@ -1,4 +1,5 @@
 import { Eyebrow, Reveal } from '@/components/ui'
+import { profile } from '@/data/profile'
 import { qualities } from '@/data/skills'
 import { cn } from '@/lib/cn'
 import type { Quality } from '@/types/content'
@@ -39,6 +40,12 @@ export function QualitiesCard({ index, className }: { index: number; className?:
           </li>
         ))}
       </ul>
+      <p className="m-0 mt-auto flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-body pt-4 text-[15px] text-muted-dark">
+        <Eyebrow tone="mutedDark" className="text-[11px] tracking-[0.08em]">
+          Centres d'intérêt
+        </Eyebrow>
+        <span className="text-cream">{profile.interests.join(' · ')}</span>
+      </p>
     </Reveal>
   )
 }

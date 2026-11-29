@@ -4,27 +4,27 @@ export const skills: readonly Skill[] = [
   {
     title: 'Vente & conseil',
     description: 'Comprendre le besoin avant de proposer : le bon produit, au bon prix, sans forcer la main.',
-    practicedAt: ['Computer Store', 'PC Galaxy'],
+    practicedAt: ['PC Galaxy', 'Mon épicerie'],
   },
   {
     title: 'Encaissement',
     description: 'Caisse, transactions et clôture tenues avec exactitude et confidentialité.',
-    practicedAt: ['Point cash', 'PC Galaxy'],
+    practicedAt: ['Point cash', 'PC Galaxy', 'Mon épicerie'],
   },
   {
     title: 'Gestion de stock',
-    description: 'Entrées, sorties et inventaires suivis via logiciel de gestion.',
-    practicedAt: ['PC Galaxy'],
+    description: 'Approvisionnement, entrées, sorties et inventaires suivis via logiciel de gestion.',
+    practicedAt: ['PC Galaxy', 'Mon épicerie'],
   },
   {
-    title: 'Service après-vente',
-    description: 'Retours et réclamations suivis pour fidéliser la clientèle.',
-    practicedAt: ['PC Galaxy'],
+    title: 'Relation client',
+    description: "Accueil, écoute et service : appris derrière le bar, pratiqué chaque jour au comptoir.",
+    practicedAt: ['La Rizière', 'Point cash'],
   },
   {
-    title: 'Assistance technique',
-    description: 'Diagnostic de base sur PC, téléphones et imprimantes.',
-    practicedAt: ['Computer Store', 'PC Galaxy'],
+    title: 'Assistance & SAV',
+    description: 'Diagnostic de base sur PC, téléphones et imprimantes, suivi des retours et réclamations.',
+    practicedAt: ['PC Galaxy'],
   },
   {
     title: 'Outils bureautiques',

@@ -4,7 +4,7 @@ import { education } from '@/data/education'
 export function EducationList() {
   return (
     <ol className="m-0 flex list-none flex-col border-t border-ink p-0">
-      {education.map(({ years, title, school }, i) => (
+      {education.map(({ years, title, school, detail }, i) => (
         <Reveal
           as="li"
           key={title}
@@ -15,6 +15,7 @@ export function EducationList() {
           <div className="flex flex-col gap-1">
             <span className="text-xl font-medium">{title}</span>
             <span className="text-[15px] text-muted">{school}</span>
+            {detail && <span className="text-sm text-muted/80 italic">{detail}</span>}
           </div>
         </Reveal>
       ))}

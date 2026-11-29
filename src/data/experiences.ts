@@ -6,21 +6,22 @@ export const experiences: readonly Experience[] = [
     role: 'Gérante',
     place: 'PC Galaxy, Fianarantsoa',
     summary:
-      "Responsable du magasin au quotidien : du stock à la caisse, jusqu'au suivi des clients après l'achat.",
-    bullets: ['Gestion des stocks et des ventes via logiciel de gestion', 'Assistance technique et service après-vente'],
-    tags: ['Gestion', 'Logiciel de caisse', 'SAV'],
+      "Responsable du magasin au quotidien : de la vente-conseil au stock, jusqu'au suivi des clients après l'achat.",
+    bullets: [
+      'Vente et conseil : PC, téléphones, imprimantes, accessoires',
+      'Gestion des stocks et des ventes via logiciel de gestion',
+      'Assistance technique et service après-vente',
+    ],
+    tags: ['Vente', 'Logiciel de gestion', 'SAV'],
   },
   {
     period: '2022 — 2024',
-    role: 'Commerciale & Technicienne',
-    place: 'Computer Store, Fianarantsoa',
+    role: "Gérante d'épicerie",
+    place: 'Ma propre épicerie, Ambalavao',
     summary:
-      'Conseil et vente sur toute la gamme du magasin, avec la compétence technique pour bien orienter chaque client.',
-    bullets: [
-      'Vente et conseil : PC, téléphones, imprimantes, accessoires',
-      'Diagnostic et accompagnement technique des clients',
-    ],
-    tags: ['Vente', 'Conseil client', 'Informatique'],
+      "J'ai créé et tenu mon propre commerce : de l'approvisionnement à la vente, chaque décision passait par moi.",
+    bullets: ['Approvisionnement et gestion des stocks', 'Vente et service aux clients'],
+    tags: ['Entrepreneuriat', 'Approvisionnement', 'Vente'],
   },
   {
     period: '2021 — 2022',
@@ -29,13 +30,5 @@ export const experiences: readonly Experience[] = [
     summary: "Gestion autonome d'un point de transactions : rigueur, confiance et contact client permanent.",
     bullets: ['Accueil des clients et encaissements', 'Gestion et suivi des transactions'],
     tags: ['Encaissement', 'Rigueur', 'Accueil'],
-  },
-  {
-    period: '2020 — 2021',
-    role: 'Barmaid',
-    place: 'La Rizière, Fianarantsoa',
-    summary: "Première expérience du service : rapidité, sourire et sens de l'équipe dans un rythme soutenu.",
-    bullets: ['Service et accueil de la clientèle', "Travail en équipe en période d'affluence"],
-    tags: ['Service', 'Équipe'],
   },
 ]
