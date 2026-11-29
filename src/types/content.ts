@@ -64,9 +64,6 @@ export interface Education {
 
 export interface Language {
   name: string
-  /** BCP 47 code, used for the greeting's lang attribute. */
-  code: string
-  greeting: string
   level: string
   label: string
   /** Proficiency between 0 and 100. */

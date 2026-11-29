@@ -2,19 +2,14 @@ import { Reveal } from '@/components/ui'
 import type { Language } from '@/types/content'
 
 export function LanguageCard({ language, index }: { language: Language; index: number }) {
-  const { name, code, greeting, level, label, percent } = language
+  const { name, level, label, percent } = language
   return (
     <Reveal
       as="article"
       index={index}
       className="group flex flex-col gap-3.5 rounded-[18px] border border-ink/10 bg-white/70 px-7 py-6 backdrop-blur-sm"
     >
-      <div className="flex flex-wrap items-baseline justify-between gap-3">
-        <h3 className="m-0 font-serif text-[34px] leading-none font-normal">{name}</h3>
-        <span lang={code} className="font-mono text-xs text-muted">
-          {greeting}
-        </span>
-      </div>
+      <h3 className="m-0 font-serif text-[34px] leading-none font-normal">{name}</h3>
       <div className="flex justify-between gap-3 text-[15px] text-body">
         <span>{level}</span>
         <span>{label}</span>
